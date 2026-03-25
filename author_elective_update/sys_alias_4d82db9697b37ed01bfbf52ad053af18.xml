@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias">
+    <sys_alias action="DELETE">
+        <configuration_template display_value="Basic Auth Demo Configuration">cbdcec63b70333008321e916de11a96c</configuration_template>
+        <connection_type>http_connection</connection_type>
+        <id>x_58872_needit.NeedIt_Spoke</id>
+        <is_internal>false</is_internal>
+        <multiple_connections>false</multiple_connections>
+        <name>NeedIt Spoke</name>
+        <parent/>
+        <retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy>
+        <sys_class_name>sys_alias</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 18:04:41</sys_created_on>
+        <sys_id>4d82db9697b37ed01bfbf52ad053af18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit.NeedIt_Spoke</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_alias_4d82db9697b37ed01bfbf52ad053af18</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 18:04:41</sys_updated_on>
+        <type>connection</type>
+    </sys_alias>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</application>
+        <file_path/>
+        <instance_id>adfcae423b4b2218a80ce0bf55e45a04</instance_id>
+        <instance_name>dev351320</instance_name>
+        <name>sys_alias_4d82db9697b37ed01bfbf52ad053af18</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias"><sys_alias action="INSERT_OR_UPDATE"><configuration_template display_value="Basic Auth Demo Configuration">cbdcec63b70333008321e916de11a96c</configuration_template><connection_type>http_connection</connection_type><id>x_58872_needit.NeedIt_Spoke</id><is_internal>false</is_internal><multiple_connections>false</multiple_connections><name>NeedIt Spoke</name><parent/><retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy><sys_class_name>sys_alias</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-25 18:04:41</sys_created_on><sys_id>4d82db9697b37ed01bfbf52ad053af18</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_58872_needit.NeedIt_Spoke</sys_name><sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package><sys_policy/><sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope><sys_update_name>sys_alias_4d82db9697b37ed01bfbf52ad053af18</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-25 18:04:41</sys_updated_on><type>connection</type></sys_alias></record_update>]]></payload>
+        <payload_hash>1129502539</payload_hash>
+        <record_name>x_58872_needit.NeedIt_Spoke</record_name>
+        <reverted_from/>
+        <source>5b2140a397f6be101bfbf52ad053aff9</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 18:04:41</sys_created_on>
+        <sys_id>46f25bd697b37ed01bfbf52ad053af6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d262b8aff0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 18:04:41</sys_updated_on>
+        <type>Connection &amp; Credential Aliases</type>
+        <update_guid>06f25bd641b37ed024889636bca0b66d</update_guid>
+        <update_guid_history>06f25bd641b37ed024889636bca0b66d:1129502539</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 18:07:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_alias">sys_alias</sys_db_object>
+        <sys_id>03d9392859de470880bce18a87015a40</sys_id>
+        <sys_metadata>4d82db9697b37ed01bfbf52ad053af18</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit.NeedIt_Spoke</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_scope_delete display_value="">94872a8897db403e8ee69a431de2fca4</sys_scope_delete>
+        <sys_update_name>sys_alias_4d82db9697b37ed01bfbf52ad053af18</sys_update_name>
+        <sys_update_version display_value="sys_alias_4d82db9697b37ed01bfbf52ad053af18">46f25bd697b37ed01bfbf52ad053af6e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 18:07:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
